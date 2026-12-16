@@ -1,13 +1,13 @@
 {% set name = "casefy" %}
-{% set version = "1.1.0" %}
+{% set version = "1.1.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/casefy-{{ version }}.tar.gz
-  sha256: 849d6e0f80506fac70ab8e18999a4ca1eb7d8f70941682383d64aa22a7497f8f
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/casefy-{{ version }}.tar.gz
+  sha256: 77cbee2abfbe49685db01165dea0dfe4a08c3a1cc33935122da6edf3c5fe02b5
 
 build:
   noarch: python
