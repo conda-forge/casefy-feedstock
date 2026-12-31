@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: casefy
-  version: "1.1.1"
+  version: "1.1.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/casefy-${{ version }}.tar.gz
-  sha256: 77cbee2abfbe49685db01165dea0dfe4a08c3a1cc33935122da6edf3c5fe02b5
+  sha256: a0f077832ccb19a5f577e0381bfd57cd6195f9516abf31a3b021cd7af69fd911
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
